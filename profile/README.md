@@ -10,4 +10,4 @@
 | Project | What it is | Status |
 |---|---|---|
 | [oreyard](https://github.com/oreyard/oreyard) | The core and the `oreyard` command, in Rust | First version: Linux, Paper and Vanilla |
-| [oreyard-desktop](https://github.com/oreyard/oreyard-desktop) | Desktop app for servers on your own computer | Not started |
+| [oreyard-desktop](https://github.com/oreyard/oreyard-desktop) | Desktop app for servers on your own computer | In development (Linux) |
