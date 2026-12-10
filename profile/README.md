@@ -5,9 +5,9 @@
   </picture>
 </p>
 
-<p align="center">Create, run and manage Minecraft servers.</p>
+<p align="center">Make a Minecraft world on your own PC and play it with your friends.</p>
 
 | Project | What it is | Status |
 |---|---|---|
-| [oreyard](https://github.com/oreyard/oreyard) | The core and the `oreyard` command, in Rust | Early version, for Windows and Linux |
-| [oreyard-desktop](https://github.com/oreyard/oreyard-desktop) | Desktop app for servers on your own computer | Early version, for Windows and Linux: [download](https://github.com/oreyard/oreyard-desktop/releases/latest) |
+| [Oreyard](https://github.com/oreyard/oreyard) | The app: make a Minecraft world on your own PC and play it with your friends | Early version, for Windows and Linux: [download](https://github.com/oreyard/oreyard/releases/latest) |
+| [Oreyard Core](https://github.com/oreyard/oreyard-core) | What the app is built on, and the `oreyard` command, in Rust | Early version, for Windows and Linux |
