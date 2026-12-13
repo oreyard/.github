@@ -17,3 +17,4 @@
 |---|---|---|
 | [Oreyard](https://github.com/oreyard/oreyard) | The app: make a Minecraft world on your own PC and play it with your friends | Early version, for Windows and Linux: [download](https://github.com/oreyard/oreyard/releases/latest) |
 | [Oreyard Core](https://github.com/oreyard/oreyard-core) | What the app is built on, and the `oreyard` command, in Rust | Early version, for Windows and Linux |
+| [Website](https://github.com/oreyard/oreyard-site) | [oreyard.suraniharsh.com](https://oreyard.suraniharsh.com/github): downloads, guides, and a copy of the app to try | Online |
