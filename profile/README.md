@@ -7,6 +7,12 @@
 
 <p align="center">Make a Minecraft world on your own PC and play it with your friends.</p>
 
+<p align="center">
+  <a href="https://oreyard.suraniharsh.com/github"><b>Website</b></a> ·
+  <a href="https://github.com/oreyard/oreyard/releases/latest"><b>Download</b></a> ·
+  <a href="https://discord.gg/vnRXtwZqG2"><b>Discord</b></a>
+</p>
+
 | Project | What it is | Status |
 |---|---|---|
 | [Oreyard](https://github.com/oreyard/oreyard) | The app: make a Minecraft world on your own PC and play it with your friends | Early version, for Windows and Linux: [download](https://github.com/oreyard/oreyard/releases/latest) |
